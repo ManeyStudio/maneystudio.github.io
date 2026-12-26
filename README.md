@@ -1,0 +1,28 @@
+# maneystudio.github.io
+
+The homepage of ManeyStudio, and the help and privacy pages of its games and apps.
+
+Plain HTML and CSS. No build step, no scripts, no fonts or counters from other servers. To look at it, open `index.html`. Every file in here can be read by everybody, this one too.
+
+| Address | File |
+| :--- | :--- |
+| https://maneystudio.github.io | `index.html` |
+| https://maneystudio.github.io/flexoff/privacy and `/support` | `flexoff/privacy.html`, `flexoff/support.html` |
+| https://maneystudio.github.io/flexoff | leads to its place on the homepage |
+
+The addresses work without `.html`. An address that stands in the App Store must keep working for as long as somebody has that version.
+
+## A new game or app
+
+1. Make a folder with its short name, in small letters. Copy `privacy.html`, `support.html` and `index.html` from `flexoff`, and write what is true for the new one. Read its code first: which data does it save, and what does it send?
+2. Put its icon into the folder, 512 pixels wide.
+3. On the homepage, give it a field in the color of its icon, and a row in the list at the end.
+4. Hang its icon on the bar, in the place of the question mark. The places are in `style.css` under `.lift`. For more than two, the hero needs a longer bar: the script that draws it lies with the source of FLEX OFF, which is private.
+5. Run `swift tools/share.swift` on a Mac, which draws the picture for links.
+
+## Rules
+
+- Only our own pictures. Nothing invented that looks real: no quotes from players, no numbers, no prizes.
+- What is not out yet says so.
+- Apple's badge comes only from Apple, unchanged. Until then a plain button leads to the App Store.
+- When a game is in more countries, change the line below that button.

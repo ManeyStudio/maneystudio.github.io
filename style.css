@@ -1,0 +1,100 @@
+/* One sheet for the homepage and for all help and privacy pages. No fonts and no scripts from outside. */
+:root {
+  color-scheme: light dark;
+  --ink: #17181c; --paper: #fff; --soft: #5b5f6b; --line: #dfe2e8; --card: #f5f6f8; --link: #0b62b8;
+  --sky: #2fb4ff; --ray: #54c3ff; --on-sky: #0c1a2b;
+  --red: #d6243f; --mint: #00e5a0;
+  --title: "DIN Alternate", Bahnschrift, "Roboto Condensed", "Arial Narrow", system-ui, sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme=light]) { --ink: #f3f4f7; --paper: #14161b; --soft: #a9afbd; --line: #30343e; --card: #1f222a; --link: #7cc4ff; --sky: #0d466f; --ray: #125586; --on-sky: #fff; --red: #ac1c33; } }
+:root[data-theme=dark] { color-scheme: dark; --ink: #f3f4f7; --paper: #14161b; --soft: #a9afbd; --line: #30343e; --card: #1f222a; --link: #7cc4ff; --sky: #0d466f; --ray: #125586; --on-sky: #fff; --red: #ac1c33; }
+:root[data-theme=light] { color-scheme: light; }
+
+* { box-sizing: border-box; min-width: 0; }
+html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 1.0625rem/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; overflow-x: clip; }
+h1, h2, h3, .name { font-family: var(--title); font-weight: 700; line-height: 1.08; text-wrap: balance; margin: 0; }
+p { margin: 0; }
+img { max-width: 100%; display: block; }
+a { color: inherit; text-underline-offset: .18em; overflow-wrap: anywhere; }
+a:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; border-radius: 6px; }
+
+/* Homepage: the stage */
+.stage { background: var(--sky) repeating-conic-gradient(from -5deg at 50% 58%, var(--ray) 0 9.8deg, var(--sky) 10deg 19.8deg, var(--ray) 20deg); color: var(--on-sky); text-align: center; padding: 0 max(4vw, 16px); }
+.top { max-width: 75rem; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: 4rem; }
+.name { white-space: nowrap; display: inline-flex; align-items: center; gap: .5rem; font-size: 1.25rem; text-decoration: none; min-height: 2.75rem; }
+.name img { width: 2rem; height: 2rem; }
+nav { display: flex; gap: clamp(.875rem, 2.5vw, 1.75rem); }
+nav a { display: inline-flex; align-items: center; min-height: 2.75rem; font-weight: 600; text-decoration: none; white-space: nowrap; }
+nav a:hover, a.plate:hover b { text-decoration: underline; }
+.stage h1 { font-size: clamp(2.125rem, 5vw, 3.5rem); margin-top: clamp(.5rem, 2vh, 1.5rem); }
+.stage h1 + p { font-size: clamp(1.0625rem, 1.7vw, 1.25rem); margin: .625rem auto 0; max-width: 40rem; text-wrap: balance; }
+
+/* The hero lifts our icons. Their places are measured on the picture: change them together with it. */
+.lift { position: relative; z-index: 1; width: min(100%, 70rem, max(35rem, (100svh - 17rem) * 2.183)); aspect-ratio: 2000 / 916; margin: clamp(1.75rem, 4vw, 3.25rem) auto -1.4%; }
+.lift > picture > img { width: 100%; height: 100%; }
+.plate { position: absolute; top: -5.6%; width: 17%; text-decoration: none; line-height: 1.25; }
+.plate img { width: 100%; height: auto; aspect-ratio: 1; border-radius: 23%; border: clamp(3px, .42vw, 5px) solid #fff; box-shadow: .25rem .5rem 0 rgb(23 24 44 / .2); }
+.plate b { display: block; font: 700 clamp(1.0625rem, 2vw, 1.5rem)/1.15 var(--title); margin-top: 1.125rem; }
+.plate b, .plate span { white-space: nowrap; }
+.plate span { display: block; font-size: clamp(.8125rem, 1.35vw, 1rem); }
+.left { left: 3.6%; } .left img { transform: rotate(-9deg); }
+.right { right: 3.6%; } .right img { transform: rotate(9deg); }
+@media (max-width: 40rem) {
+  .lift { width: calc(100% + 1rem); margin: 2.25rem -.5rem -1.2%; aspect-ratio: 1200 / 849; }
+  .plate { top: -5%; width: 21.5%; } .left { left: 1.6%; } .right { right: 1.6%; }
+  .plate b { margin-top: .75rem; }
+  /* The plates lead to the apps already. */
+  nav a:not(:last-child) { display: none; }
+}
+
+/* Homepage: one field for each app, in the color of its icon */
+.band { padding: clamp(2.75rem, 6vw, 5.5rem) max(5vw, 20px); }
+.inner { max-width: 75rem; margin: 0 auto; }
+.two { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(1.5rem, 4vw, 4rem); align-items: center; }
+.band h2 { font-size: clamp(2rem, 4.2vw, 3.25rem); }
+.say > p { margin-top: 1rem; max-width: 34rem; }
+.lead { font-size: clamp(1.125rem, 1.8vw, 1.375rem); line-height: 1.4; }
+.small { font-size: .9375rem; }
+.button { display: inline-flex; align-items: center; min-height: 3.25rem; padding: 0 1.5rem; border-radius: 1rem; background: #fff; color: #17181c; font-weight: 700; font-size: 1.125rem; text-decoration: none; }
+.button:hover { background: #ffe9ec; }
+.red { background: var(--red); color: #fff; }
+.red .button:focus-visible { outline-color: #fff; }
+.shot { width: 100%; height: auto; border: clamp(5px, .8vw, 10px) solid #101116; border-radius: clamp(18px, 3.4vw, 42px); background: #101116; }
+.three { list-style: none; margin: clamp(1.75rem, 4vw, 3.5rem) 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(1rem, 2.4vw, 2rem); }
+.three .shot { border-width: clamp(4px, .5vw, 7px); border-radius: clamp(14px, 1.8vw, 24px); }
+.three p { margin-top: .75rem; }
+
+.pages { width: 100%; border-collapse: collapse; }
+.pages th { text-align: left; font: 700 1.25rem/1.2 var(--title); padding: .5rem 1rem .5rem 0; }
+.pages td { width: 26%; }
+.pages tr { border-top: 1px solid var(--line); } .pages tr:last-child { border-bottom: 1px solid var(--line); }
+.pages a, .mail { color: var(--link); } .pages a { display: inline-flex; align-items: center; min-height: 3.25rem; }
+.end { padding: 0 max(5vw, 20px) 3rem; color: var(--soft); font-size: .9375rem; }
+.end p { max-width: 75rem; margin: 0 auto; }
+.end p + p { margin-top: .5rem; }
+@media (max-width: 52rem) {
+  .two { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 40rem) {
+  .three { grid-template-columns: minmax(0, 1fr); gap: 1.75rem; }
+}
+
+/* Help and privacy pages */
+.page { max-width: 42rem; margin: 0 auto; padding: 1rem 1.25rem 3.5rem; }
+.page .name { margin-bottom: 1.25rem; }
+.head { display: flex; align-items: center; gap: 1.125rem; margin-bottom: 1.75rem; }
+.head img { flex: none; width: 5.5rem; height: 5.5rem; border-radius: 22.5%; }
+.head p { font: 700 1.0625rem/1.2 var(--title); color: var(--soft); margin-bottom: .25rem; }
+.head h1 { font-size: clamp(1.9rem, 7vw, 2.75rem); }
+.short { background: var(--mint); color: #003d2a; border-radius: 1.5rem; padding: 1.25rem 1.5rem; font-size: 1.1875rem; line-height: 1.45; }
+.short p + p, .short h1 + p { margin-top: .5rem; }
+.short h1 { font-size: 1.5rem; }
+.page section { background: var(--card); border-radius: 1.5rem; padding: 1.25rem 1.5rem; margin-top: 1rem; }
+.page h2 { font-size: 1.3125rem; margin-bottom: .5rem; }
+.page section p + p { margin-top: .75rem; }
+.page section a, .page footer a { color: var(--link); }
+.page footer { color: var(--soft); font-size: .9375rem; margin: 1.5rem .25rem 0; }
+.page footer p + p { margin-top: .5rem; }
+.page section ul { margin: 0; padding-left: 1.2rem; } .page section li + li { margin-top: .35rem; } .page section ul + p { margin-top: .75rem; }
