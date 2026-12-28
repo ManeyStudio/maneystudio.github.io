@@ -2,16 +2,18 @@
 
 The homepage of ManeyStudio, and the help and privacy pages of its games and apps.
 
-Plain HTML and CSS. No build step, no scripts, no fonts or counters from other servers. To look at it, open `index.html`. Every file in here can be read by everybody, this one too.
+Plain HTML and CSS, plus one small script of our own for the share buttons (`share.js`; without it the plain share links still work). No build step, no scripts, fonts or counters from other servers. To look at it, open `index.html`. Every file in here can be read by everybody, this one too.
 
 | Address | File |
 | :--- | :--- |
 | https://maneystudio.github.io | `index.html` |
 | https://maneystudio.github.io/flexoff/privacy and `/support` | `flexoff/privacy.html`, `flexoff/support.html` |
-| https://maneystudio.github.io/flexoff | leads to its place on the homepage |
-| https://maneystudio.github.io/skytail | leads to its place on the homepage (the game itself is on HolyMolly) |
+| https://maneystudio.github.io/flexoff | leads to its place on the homepage (it is not in the App Store everywhere). This is the address to share |
+| https://maneystudio.github.io/skytail | goes straight to the game on HolyMolly; chats show the fox from our page. This is the address to share |
 
 Each game has a QR code beside its button (`flexoff/qr.png`, `skytail/qr.png`), shown only on big screens with a mouse. Draw a new one with `node tools/qr.mjs <address> <file.png>` from the SKYTAIL repository.
+
+HolyMolly does not allow its games inside other sites (its pages send `X-Frame-Options: DENY` and `frame-ancestors`), so SKYTAIL is linked, not embedded.
 
 The addresses work without `.html`. An address that stands in the App Store must keep working for as long as somebody has that version.
 
