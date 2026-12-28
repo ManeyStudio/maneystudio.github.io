@@ -67,9 +67,11 @@ nav a:hover, a.plate:hover b { text-decoration: underline; }
 @media (prefers-color-scheme: dark) { :root:not([data-theme=light]) .night { background: #0b2a40; } }
 :root[data-theme=dark] .night { background: #0b2a40; }
 /* A code for the phone, only where one looks at a big screen with a mouse. */
-.qr { display: flex; align-items: center; gap: 1rem; margin: 1.5rem 0 0; }
+/* The QR code and the share buttons stand in one row. */
+.act { display: flex; align-items: center; gap: 1.25rem; margin-top: 1.5rem; }
+.act .share { margin-top: 0; }
+.qr { margin: 0; flex: none; }
 .qr img { flex: none; width: 7.5rem; height: 7.5rem; border-radius: .75rem; image-rendering: pixelated; }
-.qr figcaption { font-size: .9375rem; max-width: 12rem; }
 @media (pointer: coarse), (max-width: 52rem) { .qr { display: none; } }
 /* Share: plain links, or the phone's own share sheet when share.js runs. */
 .share { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; margin-top: 1.25rem; font-size: .9375rem; }
