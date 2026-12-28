@@ -73,7 +73,6 @@ nav a:hover, a.plate:hover b { text-decoration: underline; }
 @media (pointer: coarse), (max-width: 52rem) { .qr { display: none; } }
 /* Share: plain links, or the phone's own share sheet when share.js runs. */
 .share { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; margin-top: 1.25rem; font-size: .9375rem; }
-.share span { font-weight: 600; margin-right: .25rem; }
 .share a, .share button { display: inline-flex; align-items: center; min-height: 2.75rem; padding: 0 1rem; border: 2px solid currentColor; border-radius: 999px; background: none; color: inherit; font: inherit; font-weight: 600; text-decoration: none; cursor: pointer; }
 .share a:hover, .share button:hover { background: rgb(255 255 255 / .15); }
 .share [hidden] { display: none; }
