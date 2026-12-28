@@ -9,6 +9,9 @@ Plain HTML and CSS. No build step, no scripts, no fonts or counters from other s
 | https://maneystudio.github.io | `index.html` |
 | https://maneystudio.github.io/flexoff/privacy and `/support` | `flexoff/privacy.html`, `flexoff/support.html` |
 | https://maneystudio.github.io/flexoff | leads to its place on the homepage |
+| https://maneystudio.github.io/skytail | leads to its place on the homepage (the game itself is on HolyMolly) |
+
+Each game has a QR code beside its button (`flexoff/qr.png`, `skytail/qr.png`), shown only on big screens with a mouse. Draw a new one with `node tools/qr.mjs <address> <file.png>` from the SKYTAIL repository.
 
 The addresses work without `.html`. An address that stands in the App Store must keep working for as long as somebody has that version.
 

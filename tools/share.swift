@@ -25,7 +25,7 @@ let share = draw(1200, 630) {
     let wide = 1090.0, tall = wide * 916 / 2000, left = (1200 - wide) / 2, top = 476.0
     image("pictures/hero-wide.png").draw(in: NSRect(x: left, y: top - tall, width: wide, height: tall))
     // The same places as in style.css
-    for (path, x, turn) in [("flexoff/icon.png", 0.036 + 0.085, 9.0), ("pictures/next.svg", 1 - 0.036 - 0.085, -9.0)] {
+    for (path, x, turn) in [("flexoff/icon.png", 0.036 + 0.085, 9.0), ("skytail/icon.png", 1 - 0.036 - 0.085, -9.0)] {
         let side = wide * 0.17, at = NSPoint(x: left + wide * x, y: top + tall * 0.056 - side / 2)
         NSGraphicsContext.saveGraphicsState()
         let turned = NSAffineTransform(); turned.translateX(by: at.x, yBy: at.y); turned.rotate(byDegrees: turn); turned.concat()
