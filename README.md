@@ -29,5 +29,5 @@ The addresses work without `.html`. An address that stands in the App Store must
 
 - Only our own pictures. Nothing invented that looks real: no quotes from players, no numbers, no prizes.
 - What is not out yet says so.
-- Apple's badge comes only from Apple, unchanged. Until then a plain button leads to the App Store.
+- Apple's badge comes only from Apple, unchanged (`pictures/app-store.svg`).
 - When a game is in more countries, change the line below that button.

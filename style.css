@@ -57,7 +57,16 @@ nav a:hover, a.plate:hover b { text-decoration: underline; }
 .say > p { margin-top: 1rem; max-width: 34rem; }
 .lead { font-size: clamp(1.125rem, 1.8vw, 1.375rem); line-height: 1.4; }
 .small { font-size: .9375rem; }
-.buttons { display: flex; flex-wrap: wrap; gap: .75rem; }
+.badges { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem; margin-top: 1.25rem; }
+.say > .badges + p { margin-top: 1.25rem; }
+.badge { display: inline-flex; align-items: center; height: 3.25rem; text-decoration: none; color: #fff; border-radius: .47rem; }
+.badge img { height: 100%; width: auto; }
+.badge-store { background: #000; border: 1.15px solid #a6a6a6; padding: 0 .95rem 0 .85rem; gap: .65rem; min-width: 9.75rem; font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif; }
+.badge-store:hover { background: #1a1a1a; }
+.badge-store svg { width: 1.75rem; height: 1.5625rem; flex: none; }
+.badge-store > span { display: flex; flex-direction: column; justify-content: center; gap: .125rem; line-height: 1; }
+.badge-store small { font-size: .6875rem; font-weight: 400; letter-spacing: .01em; }
+.badge-store b { font-size: 1.3125rem; font-weight: 500; letter-spacing: -.02em; }
 .button { display: inline-flex; align-items: center; min-height: 3.25rem; padding: 0 1.5rem; border-radius: 1rem; background: #fff; color: #17181c; font-weight: 700; font-size: 1.125rem; text-decoration: none; }
 .button:hover { background: #ffe9ec; }
 .red { background: var(--red); color: #fff; }
