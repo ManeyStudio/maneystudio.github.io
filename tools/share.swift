@@ -20,7 +20,7 @@ let share = draw(1200, 630) {
         for step in [0.0, 10.0] { let angle = (Double(i) * 20 + step - 5) * .pi / 180; ray.line(to: NSPoint(x: middle.x + cos(angle) * 1500, y: middle.y + sin(angle) * 1500)) }
         ray.close(); ray.fill()
     }
-    let words = NSAttributedString(string: "Small games for phone, web and PC", attributes: [.font: NSFont(name: "DINAlternate-Bold", size: 62) ?? .boldSystemFont(ofSize: 58), .foregroundColor: ink])
+    let words = NSAttributedString(string: "Pure joy, everywhere you play", attributes: [.font: NSFont(name: "DINAlternate-Bold", size: 62) ?? .boldSystemFont(ofSize: 58), .foregroundColor: ink])
     words.draw(at: NSPoint(x: 600 - words.size().width / 2, y: 528))
     let wide = 1090.0, tall = wide * 916 / 2000, left = (1200 - wide) / 2, top = 476.0
     image("pictures/hero-wide.png").draw(in: NSRect(x: left, y: top - tall, width: wide, height: tall))
