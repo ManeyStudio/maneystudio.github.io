@@ -10,7 +10,7 @@ Plain HTML and CSS, plus one small script of our own for the share buttons (`sha
 | https://maneystudio.github.io/flexoff/privacy and `/support` | `flexoff/privacy.html`, `flexoff/support.html` |
 | https://maneystudio.github.io/flexoff | leads to its place on the homepage (it is not in the App Store everywhere). This is the address to share |
 | https://maneystudio.github.io/skytail | goes straight to the game on HolyMolly; chats show the fox from our page. This is the address to share |
-| https://maneystudio.github.io/jampulse | leads to the JamPulse YouTube and Discord section on the homepage |
+| https://maneystudio.github.io/jampulse | leads to the JamPulse YouTube, TikTok and Discord section on the homepage |
 
 Each game has a QR code beside its button (`flexoff/qr.png`, `skytail/qr.png`), shown only on big screens with a mouse. Draw a new one with `node tools/qr.mjs <address> <file.png>` from the SKYTAIL repository.
 
